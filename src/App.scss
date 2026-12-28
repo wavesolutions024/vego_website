@@ -1,0 +1,28 @@
+:root{
+  --unit:14px;
+  --max-width:1400px;
+  --accent:#035454;
+  --white:#fffff;
+  --black:#00000
+}
+
+*,*::after,*::before{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.parent{
+  width: 100%;
+
+  .cont{
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0px 10px;
+  }
+}
